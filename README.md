@@ -20,11 +20,12 @@ Create an empty repository on github.com, then in this folder:
     git remote add origin https://github.com/YOUR-NAME/torahdose.git
     git push -u origin main
 
-## Deploy on Cloudflare Pages
+## Deploy on Cloudflare (Workers)
 
-Workers & Pages → Create → Pages → Connect to Git. Framework preset **Astro**,
-build command `npm run build`, output directory `dist`, environment variable
-`NODE_VERSION=24`. Then add `torahdose.co.uk` under Custom domains.
+Workers & Pages, create a Worker from this Git repository, named `torahdose`
+(it must match `wrangler.jsonc`). Build command `npm run build`, deploy command
+`npx wrangler deploy`, variable `NODE_VERSION=24`. Then add `torahdose.co.uk`
+under the Worker's Domains settings.
 
 ## Images and PDFs
 
