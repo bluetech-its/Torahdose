@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { posts, categories, categoryUrl, within } from '../../data/site';
+
+export async function getStaticPaths() {
+  const all = await posts();
+  return categories.map((c) => ({
+    params: { path: categoryUrl(c.slug).slice('/category/'.length, -1) },
+    props: { name: c.name, items: all.filter((p) => within(c.slug).includes(p.data.category)) },
+  }));
+}
+const { name, items } = Astro.props;
+---
+<Base title={name}>
+  <h1>{name}</h1>
+  <PostList items={items} />
+</Base>

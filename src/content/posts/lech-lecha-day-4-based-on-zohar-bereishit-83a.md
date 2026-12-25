@@ -1,0 +1,23 @@
+---
+title: "Lech Lecha Day 4: Based on Zohar Bereishit 83A"
+date: 2023-10-25T06:48:15
+category: lech-lecha
+---
+
+<p class="he" lang="he" dir="rtl">זוהר לך יום ד דף פ''ה ע''א</p>
+
+<p class="he" lang="he" dir="rtl">פָּתַח וְאָמַר <small>(ישעיה כ''ו)</small> נַפְשִׁי אִוִּיתִיךָ בַלַּיְלָה אַף רוּחִי בְקִרְבִי אַשַּׁחֲרֶךָ הַאי קְרָא אוֹקְמוּהָ וְאוֹקִימְנָא לֵיהּ, אֲבָל תָּא חֲזֵי נַפְשָׁא דְּבַר נַשׁ כַּד סָלִיק לְעַרְסֵיהּ נָפְקַת מִנֵּיהּ וְסַלְּקָא לְעֵילָא, וְאִי תֵּימָא דְּכֻלְּהוּ סַלְּקָאן, לָאו כָּל חַד וְחַד חָמֵי אַפֵּי מַלְכָּא אֶלָּא נַפְשָׁא סָלְקָא וְלָא אִשְׁתָּאַר בָּהּ בַּהֲדֵי גּוּפָא בַּר חַד רְשִׁימוּ <small>(נְשִׁימוּ)</small> דְּקִסְטָא דְּחִיּוּתָא דְּלִבָּא וְנַפְשָׁא אָזְלָא וּבָעְיָא לְסַלָּקָא, וְכַמָּה דַּרְגִין לְדַרְגִין לְסַלָּקָא שָׁטָאת וְהִיא אִתְעָרַעַת בְּהַנֵּי קוּמָרִין טְהִירִין דִּמְסָאֲבוּתָא, אִי הִיא דְּכִיאָת דְּלָא אִסְתְּאָבַת בִּימָמָא סָלְקָא לְעֵילָא וְאִי לָאו דְּכִיאָת אִסְתְּאָבַת בֵּינַיְהוּ וְאִתְדַבְּקָת בְּהוּ וְלָא סָלְקָא יַתִּיר וְתַמָּן מוֹדְעֵי לָהּ מִלִּין וְאִיהִי אִתְדַבָּקַת מֵאִנּוּן מִלִּין דִּזְמָן קָרִיב וּלְזִמְנִין דְּחַיְּכִין בָּהּ וּמוֹדָעִין לָהּ מִלִּין כְּדִיבִין, וּכְדֵין אָזְלָא כְּהַאי גַּוְנָא כָּל לֵילְיָא עַד דְּיִתְעָר בַּר נַשׁ וְתָאבַת לְאַתְרָהּ, זַכָּאִין אִנּוּן צַדִּיקַיָּא דְּגָלֵי לוֹן קֻדְשָׁא בְּרִיךְ הוּא רָזִין דִּילֵיהּ בְּחֶלְמָא בְּגֵין דְּיִסְתַּמְּרוּן מִן דִּינָא וַוי לְאִנּוּן חַיָּבֵי עָלְמָא דִּמְסָאֲבִין גַּרְמַיְהוּ וְנַפְשַׁיְהוּ, תָּא חֲזֵי אִנּוּן דְּלָא אִסְתָּאֲבוּ כַּד סָלְקֵי בְּעַרְסַיְהוּ נַפְשָׁא סָלְקָא וְעָאלַת בֵּין כָּל הַנֵּי דַּרְגִין בְּקַדְּמִיתָא וְסָלְקָא וְלָא אִתְדַבְּקָת בְּהוּ וּלְבָתַר אָזְלָא וְשָׁטַאת וְסָלְקָא כְּפוּם אוֹרְחָה הַהִיא נַפְשָׁא דְּזָכַת לְסַלָּקָא אִתְחָזֵיאָת קַמֵּיהּ דְּסָבַר אַפֵּי יוֹמִין וְאִתְדַבָּקַת בִּרְעוּתָא לְאִתְחֲזָאָה בְּתִיאוּבְתָּא עִלָּאָה לְמֶחֱמֵי בְּנוֹעַם מַלְכָּא וּלְבַקְּרָא בְּהֵיכְלֵיהּ וְדָא הוּא בַּר נַשׁ דְּאִית לֵיהּ חוּלָקָא תָּדִיר בְּעָלְמָא דְּאָתֵי וְדָא הִיא נַפְשָׁא דִּכְסִיפָא דִּילָהּ כַּד סָלְקָא בּקֻדְשָׁא בְּרִיךְ הוּא <small>(תָּדִיר)</small> וְלָא אִתְדַבָּקַת בְּהַנֵּי זֵינִין טְהִירִין אָחֳרָנִין וְהִיא אָזְלַת בָּתַר זֵינָא קַדִּישָׁא בְּאַתְרָא <small>(ד''א בָּתַר אַתְרָא)</small> דְּנָפְקָת מִתַּמָּן, וּבְגִין כָּךְ כְּתִיב נַפְשִׁי אִוִּיתִיךָ בַלַּיְלָה בְּגֵין לְמִרְדָף בַּתְרָךְ וְלָא לְאִתְפַּתָּאָה בָּתַר זֵינָא אָחֳרָא נוּכְרָאָה:'</p>
+
+<p>Lech Lecha Day 4: Based on Zohar Breishit 83A</p>
+
+<p>Rabbi Shimon was walking along the way, accompanied by his son Rabbi Elazar, Rabbi Aba, and Rabbi Yehuda. As they were walking, Rabbi Shimon said: I am amazed that the people of this world do not pay attention to the words of Torah or to understanding the reason for their own existence in the world! He opened [his discourse] by saying: "my nefesh desired you at night; as long as my ruach is within me will I seek and await you". (Isaiah 26:9) This verse has already been explained. But come and see! When a person goes to bed to sleep, his nefesh departs and ascends on high. And if you say that they all elevate on high — it is not so! Because not every one sees the face of the King. But the nefesh ascends, leaving but an impression, in the form of minimum life for the heart, in the body.</p>
+
+<p>As the nefesh leaves and wishes to rise [up to malchut], there are many levels to ascend. It wanders about and meets [three levels of] kelipot ["tohu," "vohu," and darkness which shine there, and then it passes through kelipat noga, and from there it rises to holiness] If the nefesh is pure and has not been defiled during the day, then it rises upward. But if it is impure, then it is attached among [those kelipot] and ascends no further.</p>
+
+<p>And there [the kelipot] tell the nefesh [of various heavenly decrees in his dream] and it cleaves onto them. Sometimes, they scoff with the nefesh and lie to it. So it wanders all night until the person wakes up. Then the nefesh returns to its place [in his body]. Fortunate are the righteous that G‑d reveals His secrets to them in their dreams, so that they may protect themselves from judgment. Woe to those wicked people who defile themselves [during the day].</p>
+
+<p>Come and see! Those who have not defiled themselves, when they go to bed to sleep, the nefesh ascends, first passing among the levels [of kelipot mentioned above]. And it ascends and does not cleave to them. It continues to wander and climb, according to its way [and its level of purity].</p>
+
+<p>The nefesh that merits to ascend appears before the King and clings passionately to be seen and to gaze at the pleasantness of the King and visit His palace. Such person shall always have a share in the World to Come.</p>
+
+<p>(chabad.org)</p>

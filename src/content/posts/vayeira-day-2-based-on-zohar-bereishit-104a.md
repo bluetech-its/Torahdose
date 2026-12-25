@@ -1,0 +1,21 @@
+---
+title: "Vayeira Day 2: Based on Zohar Bereishit 104A"
+date: 2023-10-30T09:37:22
+category: vayera
+---
+
+<p class="he" lang="he" dir="rtl">זוהר וירא יום ב' דף ק''ד ע''א</p>
+
+<p class="he" lang="he" dir="rtl">וַיָּקוּמוּ מִשָּׁם הָאֲנָשִׁים וַיַּשְׁקִיפוּ עַל פְּנֵי סְדוֹם, רַבִּי אֶלְעָזָר אָמַר תָּא חֲזֵי כַּמָּה אַנְהַג קֻדְשָׁא בְּרִיךְ הוּא טִיבוּ עִם כָּל בְּרִיָּן וְכָל שֶׁכֵּן לְאִנּוּן דְּאָזְלֵי בְּאוֹרְחוֹי דַּאֲפִלּוּ בְּזִמְנָא דְּבָעֵי לְמֵידָן עָלְמָא אִיהוּ גָּרִים לְמַאן דְּרָחִים לֵיהּ לְמִזְכֵּי בְּמִלָּה עַד לָא יֵיתֵי הַהוּא דִּינָא לְעָלְמָא, דְּתָנֵינָן בְּשַׁעְתָּא דְּקֻדְשָׁא בְּרִיךְ הוּא רָחִים לֵיהּ לְבַר נַשׁ מְשַׁדַּר לֵיהּ דּוֹרוֹנָא וּמַאן אִיהוּ מַסְכְּנָא בְּגִין דְּיִזְכֵּי בֵּיהּ וְכֵיוָן דְּזָכֵי בֵּיהּ אִיהוּ אַמְשִׁיךְ עֲלֵיהּ חַד חוּטָא דְּחֶסֶד דְּאִתְמַשָּׁךְ מִסְטָר יְמִינָא וּפָרִישׂ אֲרֵישֵׁיהּ וְרָשִׁים לֵיהּ בְּגִין דְּכַד יֵיתִי דִּינָא לְעָלְמָא הַהוּא מְחַבְּלָא יִזְדַּהַר בֵּיהּ וְזָקִיף עֵינוֹי וְחָמָא לְהַהוּא רְשִׁימוּ וּכְדֵין אִסְתַּלַּק מִנֵּיהּ וְאִזְדָהַר בֵּיהּ בְּגִנֵּי כָּךְ אַקְדִּים לֵיהּ קֻדְשָׁא בְּרִיךְ הוּא בַּמֶּה דְּיִזְכֵּי, וְתָא חֲזֵי כַּד בָּעָא קֻדְשָׁא בְּרִיךְ הוּא לְאַיְתָאָה דִּינָא עַל סְדוֹם אַזְכֵּי קוֹדֶם לְאַבְרָהָם וְשָׁדַר לֵיהּ דּוֹרוֹנָא לְמִזְכֵּי עִמְּהוֹן בְּגִין לְשֵׁזָבָא לְלוֹט בַּר אֲחוּהָ מִתַּמָּן הֲדָא הוּא דִּכְתִיב וַיִּזְכּוֹר אֱלֹקִים אֶת אַבְרָהָם וַיְּשַׁלַּח אֶת לוֹט מִתּוֹךְ הַהֲפֵכָה וְלָא כְּתִיב וַיִּזְכּוֹר אֱלֹקִים אֶת לוֹט דְּהָא בִּזְכוּתֵיהּ דְּאַבְרָהָם אִשְׁתֵּזָב, וּמַאי וַיִּזְכּוֹר דְּדָכִיר לֵיהּ מַאי דְּאַזְכֵּי קוֹדֶם עִם אִנּוּן תְּלָת מַלְאָכִין, כְּגַוְנָא דָּא בַּר נַשׁ דְּיִזְכֵּי בִּצְדָקָה עִם בְּנֵי נְשָׁא בְּשַׁעְתָּא דְּדִינָא שַׁרְיָא בְּעָלְמָא קֻדְשָׁא בְּרִיךְ הוּא אִדְכַּר לֵיהּ לְהַהִיא צְדָקָה דְּעָבַד בְּגִין דִּבְכָל שַׁעְתָּא דְּזָכֵי בַּר נַשׁ הָכִי אִכְתִּיב עֲלֵיהּ לְעֵילָא וַאֲפִלּוּ בְּשַׁעְתָּא דְּדִינָא שַׁרְיָא עֲלוֹי קֻדְשָׁא בְּרִיךְ הוּא אַדְכַּר לֵיהּ לְהַהוּא טִיבוּ דְּעָבַד וְזָכָה עִם בְּנֵי נְשָׁא כְּמָה דְּאַתְּ אָמַר (משלי י''א) וּצְדָקָה תַּצִיל מִמָּוֶת, בְּגִנֵּי כָּךְ אַקְדִּים לֵיהּ קֻדְשָׁא בְּרִיךְ הוּא לְאַבְרָהָם בְּגִין דְּיִזְכֵּי וִישֵׁזִיב לְלוֹט</p>
+
+<p>Vayeira Day 2: Based on Zohar Bereishit 104A</p>
+
+<p>And the men rose up from there, and gazed upon Sodom." (Gen. 18:16) Rabbi Elazar said: Come and see how G‑d shows goodness to all beings, but especially to those who follow His path. Even when He decides to judge the world, He arranges for anyone who loves Him to do a mitzvah before the world is punished.</p>
+
+<p>This corresponds to what we have learned. When G‑d loves a person, He sends him a gift. And what is this gift? It is a poor man that he may merit [doing a mitzva of charity] through him. Then [the poor one up High, the Shechinah] draws a thread of grace from the right side [of chesed] upon him. He spreads [the thread] upon his head and marks him, so that when judgment comes to the world, the Angel of Destruction will take care not to harm him. Because he raises his eyes and notices that mark, he avoids him. This is why G‑d arranges beforehand to make him meritorious.</p>
+
+<p>Come and see! When G‑d planned to execute judgment on Sodom, He first gave Avraham the opportunity to make himself meritorious by sending him a gift [of three wayfarers] to give him merit through them, in order to [become deserving] to save Lot, his nephew, from destruction. This is why it is written: "and G‑d remembered Abraham, and sent Lot out of the midst of the overthrow," (Gen. 19:29) and not, 'and G‑d remembered Lot' [for Lot wasn't saved in his own merit] but in Abraham's merit he was saved and "remembered" - He remembered the previous meritorious act that Abraham performed with the three angels.</p>
+
+<p>In the same manner, when harsh judgment hangs over the world, G‑d remembers the charitable deeds that men performed. Every time a person performs a mitzvah it is noted above; even when there is harsh judgment on this person [himself], G‑d remembers the good that he has done and has merited through other people. As it is written: "but charity delivers from death." (Proverbs 11:4) According to this, G‑d arranged in advance that opportunity for Abraham to do a mitzvah, so that by his merit Lot would be saved.</p>
+
+<p>(chabad.org)</p>

@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { posts, books, available, banner, youtubeId, email } from '../data/site';
+const latest = (await posts()).slice(0, 6);
+---
+<Base>
+  {available(banner) && <div class="banner"><img src={banner} alt="TorahDose" width="900" height="900" /></div>}
+
+  <section class="hero">
+    <h1>Find Your Purpose</h1>
+    <p>At TorahDose, We are dedicated to helping Jews and Non-Jews find their way to G-d by providing amazing Shiurim and tools in one Place. Enjoy!</p>
+  </section>
+
+  <div class="video">
+    <iframe src={`https://www.youtube-nocookie.com/embed/${youtubeId}`} title="TorahDose video" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  </div>
+
+  <h2>Books</h2>
+  <div class="books">
+    {books.map((b) => (
+      <article>
+        {available(b.image) && (available(b.href)
+          ? <a href={b.href} rel="noopener"><img src={b.image} alt={b.title} width="300" height="200" /></a>
+          : <img src={b.image} alt={b.title} width="300" height="200" />)}
+        <h3>{b.title}</h3>
+        {available(b.href)
+          ? <a class="button" href={b.href} rel="noopener">{b.action}</a>
+          : <span class="meta">Coming soon</span>}
+      </article>
+    ))}
+  </div>
+
+  <h2>Latest From Our Blog</h2>
+  <PostList items={latest} />
+  <p class="more"><a href="/blog/">All posts →</a></p>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p><a class="button" href={`mailto:${email}`}>{email}</a></p>
+  </section>
+</Base>

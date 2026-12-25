@@ -1,0 +1,46 @@
+---
+import '../styles/global.css';
+import { available, logo, email, categories, categoryUrl } from '../data/site';
+interface Props { title?: string; description?: string }
+const { title, description = 'Saving Jews With Amazing Shiurim & Tools' } = Astro.props;
+const full = title ? `${title} · TorahDose` : 'TorahDose';
+const parshiot = categories.filter((c) => c.parent === 'bereshit');
+const hasLogo = available(logo);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {hasLogo && <link rel="icon" href={logo} />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/">{hasLogo && <img src={logo} alt="" />}TorahDose</a>
+      <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/downloads/">Downloads</a>
+        <details>
+          <summary>Daily Zohar</summary>
+          <div class="menu">
+            <a href={categoryUrl('daily-zohar')}>All Daily Zohar</a>
+            <a href={categoryUrl('bereshit')}>Bereshit</a>
+            {parshiot.map((c) => <a class="sub" href={categoryUrl(c.slug)}>{c.name}</a>)}
+          </div>
+        </details>
+        <a href="/blog/">Blog</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <p>TorahDose · Saving Jews With Amazing Shiurim &amp; Tools</p>
+      <p><a href={`mailto:${email}`}>{email}</a></p>
+    </footer>
+  </body>
+</html>

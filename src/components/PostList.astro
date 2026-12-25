@@ -1,0 +1,14 @@
+---
+import { category, formatDate } from '../data/site';
+const { items } = Astro.props;
+---
+<ul class="cards">
+  {items.map((p: any) => (
+    <li>
+      <a href={`/${p.id}/`}>
+        <span class="meta">{category(p.data.category).name} · {formatDate(p.data.date)}</span>
+        <span class="card-title">{p.data.title}</span>
+      </a>
+    </li>
+  ))}
+</ul>

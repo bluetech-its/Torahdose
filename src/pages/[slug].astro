@@ -1,0 +1,26 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { posts, category, categoryUrl, formatDate } from '../data/site';
+
+export async function getStaticPaths() {
+  const all = await posts(); // newest first
+  return all.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, prev: all[i + 1], next: all[i - 1] },
+  }));
+}
+const { post, prev, next } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={post.data.title}>
+  <article class="post">
+    <p class="meta"><a href={categoryUrl(post.data.category)}>{category(post.data.category).name}</a> · {formatDate(post.data.date)}</p>
+    <h1>{post.data.title}</h1>
+    <Content />
+    <nav class="pager" aria-label="Posts">
+      {prev ? <a href={`/${prev.id}/`}>← {prev.data.title}</a> : <span></span>}
+      {next && <a href={`/${next.id}/`}>{next.data.title} →</a>}
+    </nav>
+  </article>
+</Base>

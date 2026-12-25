@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "daily-zohar",
+    "name": "Daily Zohar - Chok L'Yisrael",
+    "parent": null
+  },
+  {
+    "slug": "bereshit",
+    "name": "Bereshit",
+    "parent": "daily-zohar"
+  },
+  {
+    "slug": "lech-lecha",
+    "name": "Lech Lecha",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "vayera",
+    "name": "Vayera",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "chaye-sara",
+    "name": "Chaye Sara",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "toldot",
+    "name": "Toldot",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "vayetse",
+    "name": "Vayetse",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "vayishlach",
+    "name": "Vayishlach",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "vayeshev",
+    "name": "Vayeshev",
+    "parent": "bereshit"
+  },
+  {
+    "slug": "miketz",
+    "name": "Miketz",
+    "parent": "bereshit"
+  }
+]

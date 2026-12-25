@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { downloads, available } from '../data/site';
+---
+<Base title="Downloads">
+  <h1>Downloads</h1>
+  <div class="books">
+    {downloads.map((d) => (
+      <article>
+        <h2>{d.title}</h2>
+        {available(d.href)
+          ? <a class="button" href={d.href}>Download</a>
+          : <span class="meta">Coming soon</span>}
+      </article>
+    ))}
+  </div>
+</Base>

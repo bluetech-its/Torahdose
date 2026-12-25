@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://torahdose.co.uk/sitemap-index.xml

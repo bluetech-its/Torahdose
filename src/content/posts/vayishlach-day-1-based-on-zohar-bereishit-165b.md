@@ -1,0 +1,23 @@
+---
+title: "Vayishlach Day 1: Based on Zohar Bereishit 165b"
+date: 2023-11-26T09:37:54
+category: vayishlach
+---
+
+<p class="he" lang="he" dir="rtl">זוהר וישלח דף קס''ה ע''ב</p>
+
+<p class="he" lang="he" dir="rtl">וַיִּשְׁלַח יַעֲקֹב מַלְאָכִים וְגוֹ', רַבִּי יְהוּדָה פָּתַח (תהלים צ''א) כִּי מַלְאָכָיו יְצַוֶּה לָךְ לִשְׁמָרְךָ בְּכָל דְּרָכֶיךָ הַאי קְרָא אוֹקְמוּהָ חֲבְרַיָּא, דְּהָא בְּשַׁעְתָּא דְּבַר נַשׁ אָתֵי לְעָלְמָא מִיָּד אִזְדַּמַּן בַּהֲדֵיהּ יֵצֶר הָרַע דְּאִיהוּ מְקַטְּרֵג לֵיהּ לְבַר נַשׁ תָּדִיר כְּמָה דְּאַתְּ אָמַר (בראשית ד') לַפֶּתַח חַטָּאת רוֹבֵץ, מַאי חַטָּאת רוֹבֵץ, דָּא יֵצֶר הָרַע, וְדָוִד הָכִי נַמֵּי קַרְיֵהּ חַטָּאת דִּכְתִיב (תהלים נ''א) וְחַטָּאתִי נֶגְדִי תָמִיד, בְּגִין דְּאִיהוּ עָבִיד לֵיהּ לְבַר נַשׁ כָּל יוֹמָא לְמֶחֱטֵי קַמֵּי מָרֵיהּ, וְיֵצֶר הָרַע דָּא לָא אִתְעַדִּי מִבַּר נַשׁ מִיּוֹמָא דְּאִתְיַלִּיד בַּר נַשׁ לְעָלְמִין וְיֵצֶר הַטּוֹב אָתֵי לְבַר נַשׁ מִיּוֹמָא דְּאָתֵי לְאִתְדַכָּאָה וְאֵימָתַי אָתֵי בַּר לְאִתְדַכָּאָה כַּד אִיהוּ בַּר תְּלֵיסָר שְׁנִין כְּדֵין אִזְדַוַּג בַּר נַשׁ בְּתַרְוַיְהוּ חַד מִימִינָא וְחַד מִשְּׂמָאלָא יֵצֶר טוֹב לִימִינָא וְיֵצֶר רָע לִשְׂמָאלָא, וְאִלֵּין אִנּוּן תְּרֵין מַלְאָכִין מַמָּשׁ מְמַנָּן וְאִנּוּן מִשְׁתַּכְּחִין תָּדִיר בַּהֲדֵיהּ דְּבַר נַשׁ, אָתֵי בַּר נַשׁ לְאִתְדַכָּאָה הַהוּא יֵצֶר הָרַע אִתְכַפְיָא קַמֵּיהּ וְשַׁלִּיט יְמִינָא עַל שְׂמָאלָא וְתַרְוַיְהוּ מִזְדַוְּגִין לְנַטָּרָא לֵיהּ לְבַר נַשׁ בְּכָל אָרְחוֹי דְּהוּא עָבִיד הֲדָא הוּא דִּכְתִיב כִּי מַלְאָכָיו יְצַוֶּה לָךְ לִשְׁמָרְךָ בְּכָל דְּרָכֶיךָ, רַבִּי אֶלְעָזָר מוֹקִים לֵיהּ לְהַאי קְרָא בְּיַעֲקֹב דְּקֻדְשָׁא בְּרִיךְ הוּא אַזְמִין בַּהֲדֵיהּ מַלְאָכִין מְשַׁרְיָן מְמַנָּן בְּגִין דְּהָא אִיהוּ אָתֵי שְׁלִים בְּשִׁבְטִין עִלָאִין כֻּלְּהוּ שְׁלֵמִין כִּדְקָא יָאוּת כְּמָה דְּאִתְמָר (דִּכְתִיב) וְיַעֲקֹב הָלַךְ לְדַרְכּוֹ וַיִּפְגְּעוּ בוֹ מַלְאֲכֵי אֱלֹקִים וְאִתְמָר, וְהָכָא כֵּיוָן דְּאִשְׁתֵּזִיב מִנֵּיהּ דְּלָבָן וְהָא אִתְפָּרַשׁ מִנֵּיהּ כְּדֵין אִזְדַוָּגַת עִמֵּיהּ שְׁכִינְתָּא וְאָתוּ מְשַׁרְיָן קַדִּישִׁין לְסָחֳרָא לֵיהּ וּכְדֵין וַיֹּאמֶר יַעֲקֹב כַּאֲשֶׁר רָאָם וְגוֹ' וּמֵאִנּוּן מַלְאָכִין שָׁדַר לֵיהּ לְעֵשָׂו הֲדָא הוּא דִּכְתִיב וַיִּשְׁלַח יַעֲקֹב מַלְאָכִים, מַלְאָכִים מַמָּשׁ הֲווּ וַדַּאי:</p>
+
+<p>Vayishlach Day 1: Based on Zohar Bereishit 165b</p>
+
+<p>"And Jacob sent [angelic] messengers…" (Gen. 32:4) Rabbi Yehuda opened [his discourse] with the verse: "For He shall give His angels charge over you to guard you in all your ways". (Psalms 91:11) This verse has already been explained by my Colleagues. When one is born into this world, the Evil Inclination immediately meets with him and constantly denounces him, as it is written, "sin crouches at the door" (Gen 4:7). What is meant by "sin crouches"? It refers to the Evil Inclination. 1</p>
+
+<p>David also called it [the Evil Inclination] 'sin', as it is written, "and my sin is ever before me" (Psalms 51:5) [in singular form]. This is because it tempts man every day to sin before his Master. The Evil Inclination never leaves man, from the day of his birth.</p>
+
+<p>The Good Inclination comes to man only when he comes to be purified. And when does man come to be purified? On his thirteenth birthday [when he becomes obligated in doing commandments (age 12 for a female)], man joins with both of them, the Good Inclination on his right and the Evil Inclination on his left. They are truly two appointed angels appointed [to guard over man] and they are with him constantly.</p>
+
+<p>When man seeks to be purified [and repent his sins], the Evil Inclination is humbled before him and the right rules over the left. And both inclinations together watch over man whichever way he travels. This is the essence of the verse: "For He shall give His angels charge over you to keep you all your ways" (Psalms 91:11) [whether good or bad; if one strengthens his Good Inclination over the Evil Inclination, then the evil angel will say Amen against its will to all his good actions].</p>
+
+<p>Rabbi Elazar applies this verse to Jacob, as G‑d placed with Jacob legions of appointed angels, as he came complete with the supernal tribes who were in a state of perfection. As it is written: "And Jacob continued on his way, and angels of G‑d met him". (Gen. 32:2) It has been explained that after being saved from Laban and departing from him, the Shechinah connected to Jacob and legions of saintly angels surrounded him. At that point " Jacob said when he saw them [this is a G‑dly camp]" (Ibid. 32:3) From these angels, he sent a group to Esau. This is the meaning of the verse: "And Jacob sent messengers." Surely these were real angels.</p>
+
+<p>Translated and annotated by Rahmiel-Hayyim Drizin from the Zohar selection in Hok L'Yisrael</p>
